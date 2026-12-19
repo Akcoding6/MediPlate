@@ -1,0 +1,5 @@
+data/
+supabase/seed/nevo_foods.sql
+supabase/seed/cofid_foods.sql
+.env
+
